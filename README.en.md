@@ -32,6 +32,12 @@ The installer has no Windows code signature. If Windows displays “Unknown publ
 
 Press **G** to browse the community. Click an ability icon next to the agent’s name and filter by difficulty, tags or number of shots. These are the default bindings.
 
+### Share a pro lineup
+
+Turn on **职业点位** when uploading and enter the team and player ID. The app adds a fixed `【Team Player】` prefix and the **职业同款** tag. To correct either field on a published lineup, open your post and choose **编辑点位资料 → 编辑选手 ID**.
+
+Contributors supply the player attribution. A `+2` on the thumbnail means two more featured tags are visible in the lineup details.
+
 ### Support the developer
 
 If the trainer helped you learn a lineup, you can support the developer through **投喂作者** in the top right of the home screen.
