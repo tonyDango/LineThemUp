@@ -18,7 +18,7 @@ Line Them Up is a VALORANT lineup trainer for Windows. Pick a starting position 
 - **System**　64-bit Windows, a Direct3D 11 compatible GPU and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Game**　Install and update VALORANT first. The trainer reads map resources from your local game installation. The international and mainland China clients are supported.
 
-**Current version 2.12.12**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
+**Current version 2.12.14**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
 
 - **2.12.0 and later**　Choose **立即更新** (Update now) in the lower right of the home screen. The Quark backup installer contains 2.12.0, so update in the app after installing.
 - **2.11.0 and earlier**　Close the app and use the latest GitHub installer. Select **更新安装** in the original directory to keep your saved lineups and sign-in profile.
@@ -42,6 +42,14 @@ Press **G** to browse the community. Click an ability icon next to the agent’s
 The main image shows where to aim. Choose either thumbnail to see the landing area or the full trajectory. Use the arrow buttons to move between views. Each shot in a two-shot lineup has its own set of images.
 
 Browse other maps while training. The app loads the selected map when you start a trial. New screenshots hide the personal crosshair, arms and equipment. The circle marks the aiming reference. The HUD and previously published images stay intact. Mark the reference, pick the aiming method and add instructions for each shot. The list loads small previews, and full-size images are fetched on demand and cached locally. The popular-lineup overlay reads only marker data for the current map.
+
+### Author profiles and lineup names
+
+Click the author below a lineup to browse their public posts and see total likes and favorites. Profiles use the same filters and sorting as the community. **返回** returns to the previous lineup. Imported posts are grouped by their original byline.
+
+While training, choosing an agent in the community only filters the list. Start a trial to switch agents and maps. A flame marks popular lineups, and pro credits appear in color.
+
+The upload form shows the map separately and removes the default map prefix from the title. To rename one of your published lineups, open **编辑点位资料**.
 
 ### Correct a published lineup
 
