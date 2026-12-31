@@ -18,9 +18,9 @@ Line Them Up is a VALORANT lineup trainer for Windows. Pick a starting position 
 - **System**　64-bit Windows, a Direct3D 11 compatible GPU and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Game**　Install and update VALORANT first. The trainer reads map resources from your local game installation. The international and mainland China clients are supported.
 
-**Current version 2.12.16**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
+**Current version 2.12.17**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
 
-This release updates local trajectory simulation and route planning. Save your practice session before updating from 2.12.15 and let the app restart. Your existing lineups remain compatible.
+New installations default to **linethemup** on the desktop. The installer offers to move a registered installation from the previous default folder. After an in-app update, the move happens on the next normal exit. Custom paths are kept and existing destination folders are left untouched.
 
 - **2.12.0 and later**　Choose **立即更新** (Update now) in the lower right of the home screen. The Quark backup installer contains 2.12.0, so update in the app after installing.
 - **2.11.0 and earlier**　Close the app and use the latest GitHub installer. Select **更新安装** in the original directory to keep your saved lineups and sign-in profile.
