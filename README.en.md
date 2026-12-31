@@ -18,7 +18,7 @@ Line Them Up is a VALORANT lineup trainer for Windows. Pick a starting position 
 - **System**　64-bit Windows, a Direct3D 11 compatible GPU and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Game**　Install and update VALORANT first. The trainer reads map resources from your local game installation. The international and mainland China clients are supported.
 
-**Current version 2.12.25**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
+**Current version 2.12.26**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
 
 New installations default to **linethemup** on the desktop. The installer offers to move a registered installation from the previous default folder. After an in-app update, the move happens on the next normal exit. Custom paths are kept and existing destination folders are left untouched.
 
@@ -37,7 +37,9 @@ On your first visit to the home screen, sign in or create a free account. To try
 2. Compare the suggested routes and try one. Look around the starting position, then left-click **下一步** (Next) to restore the precise aim. Press **N** to magnify an aiming reference. Press **V** after release to see where the projectile bounces and lands.
 3. Press **R** to retry. During free practice, press **F9** after landing to save a lineup. Open saved lineups with **O**.
 
-Double-tap **Space** to preview a jump throw from the ground. You jump on release. Double-tap **Ctrl** to stay crouched, including on retries. Double-tap the same key again to cancel. In a match, settings open on the Training tab. Use Controls to hide the key hints on both sides.
+Press **CapsLock + Space** to preview a jump throw from the ground. You jump on release. Press **CapsLock + Ctrl** to stay crouched, including on retries. Repeat the same combination to cancel. In a match, settings open on the Training tab. Use Controls to hide the key hints on both sides.
+
+The map and 3D scene show the 15 m suppression radius of KAY/O’s knife. You can now choose from 30 community avatars. Press **Alt + Enter** or **F11** to switch between windowed and borderless fullscreen.
 
 Press **5** to switch between holding the mouse button to draw the bow and setting the charge with the wheel. Hold **Alt** and scroll to zoom the magnifier. Scrolling alone still adjusts bow charge in wheel mode. Set the lens diameter in display settings.
 
