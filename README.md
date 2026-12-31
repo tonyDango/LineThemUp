@@ -18,7 +18,7 @@
 - **系统**　64 位 Windows，支持 Direct3D 11 的显卡，以及 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
 - **游戏**　请先安装并更新《无畏契约》国服或 VALORANT 国际服。精确制导会从本机游戏目录读取地图资源。
 
-**当前版本 2.12.19**。首次安装请下载上方的 Windows x64 安装包，运行 `LineupLab-Setup-x64.exe` 并选择安装目录。首次进入一张地图需要建立本地缓存，之后进入会更快。
+**当前版本 2.12.20**。首次安装请下载上方的 Windows x64 安装包，运行 `LineupLab-Setup-x64.exe` 并选择安装目录。首次进入一张地图需要建立本地缓存，之后进入会更快。
 
 新安装默认目录为桌面的 **linethemup**。从旧默认目录运行安装包升级时会预选迁移。客户端内更新后，首次正常退出时会自动改名。已登记的自定义路径会保留，目标已存在时不会覆盖。
 
