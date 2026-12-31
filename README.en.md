@@ -18,7 +18,7 @@ Line Them Up is a VALORANT lineup trainer for Windows. Pick a starting position 
 - **System**　64-bit Windows, a Direct3D 11 compatible GPU and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 - **Game**　Install and update VALORANT first. The trainer reads map resources from your local game installation. The international and mainland China clients are supported.
 
-**Current version 2.12.14**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
+**Current version 2.12.15**. For a new installation, download the Windows x64 installer above and run `LineupLab-Setup-x64.exe`. Each map takes longer to open the first time while the app builds a local cache.
 
 - **2.12.0 and later**　Choose **立即更新** (Update now) in the lower right of the home screen. The Quark backup installer contains 2.12.0, so update in the app after installing.
 - **2.11.0 and earlier**　Close the app and use the latest GitHub installer. Select **更新安装** in the original directory to keep your saved lineups and sign-in profile.
@@ -29,11 +29,15 @@ The installer has no Windows code signature. If Windows displays “Unknown publ
 
 ## Practice your first lineup
 
-1. Choose a map and agent. Start training, stand where you want to throw from and press **J** to pick a target.
+On your first visit to the home screen, sign in or create a free account. To try route planning as a guest, close the sign-in window and select **稍后再说** (Maybe later). Guests can plan three routes.
+
+1. Choose a map and agent. Start training, stand where you want to throw from and press **J** to plan from your current view. The barrier drops when you start picking a target and reappears when you review the starting position.
 2. Compare the suggested routes and try one. Look around the starting position, then left-click **下一步** (Next) to restore the precise aim. Press **N** to magnify an aiming reference. Press **V** after release to see where the projectile bounces and lands.
 3. Press **R** to retry. During free practice, press **F9** after landing to save a lineup. Open saved lineups with **O**.
 
-Double-tap **Space** or **Ctrl** to preview a jump throw or crouch throw from standing eye level. The movement happens when you release the projectile. Double-tap again to cancel. Hold **Alt** and scroll to zoom the magnifier. Scrolling alone still adjusts bow charge in wheel mode. Set the lens diameter in display settings.
+Double-tap **Space** to preview a jump throw from the ground. You jump on release. Double-tap **Ctrl** to stay crouched, including on retries. Double-tap the same key again to cancel. In a match, settings open on the Training tab. Use Controls to hide the key hints on both sides.
+
+Press **5** to switch between holding the mouse button to draw the bow and setting the charge with the wheel. Hold **Alt** and scroll to zoom the magnifier. Scrolling alone still adjusts bow charge in wheel mode. Set the lens diameter in display settings.
 
 Press **G** to browse the community. Click an ability icon next to the agent’s name and filter by difficulty, tags or number of shots. These are the default bindings.
 
